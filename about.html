@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Ebook Shelf</title>
+    <link rel="icon" type="image/jpeg" href="images/logoo.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,560;7..72,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img src="images/logoo.jpg" alt="Ebook Shelf logo">
+            <span>Ebook Shelf</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons" id="auth-buttons">
+            <a href="login.html" class="btn btn-login">Login</a>
+            <a href="signup.html" class="btn btn-signup">Sign Up</a>
+        </div>
+    </header>
+
+    <section class="page-intro">
+        <p class="eyebrow">About the shelf</p>
+        <h1>A small library, kept in order.</h1>
+    </section>
+
+    <main class="page-wrap prose">
+        <p>Ebook Shelf is a local reading room for people who want Islamic studies, history, technology, and a few other shelves without digging through a crowded storefront. The books themselves open from their source links. This site keeps the catalog, the accounts, and the messages.</p>
+        <p>Readers can browse without an account. Signing up stores a name, an email, and a hashed password in MySQL. Contact messages are saved in their own table, separate from accounts.</p>
+        <p><a href="preview.html">Open a sample reading page</a></p>
+    </main>
+
+    <footer class="site-footer">
+        <p class="copy">&copy; 2026 Ebook Shelf. All rights reserved.</p>
+    </footer>
+    <script src="js/site.js"></script>
+</body>
+</html>

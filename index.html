@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Ebook Shelf</title>
+    <link rel="icon" type="image/jpeg" href="images/logoo.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,560;7..72,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img src="images/logoo.jpg" alt="Ebook Shelf logo">
+            <span>Ebook Shelf</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons" id="auth-buttons">
+            <a href="login.html" class="btn btn-login">Login</a>
+            <a href="signup.html" class="btn btn-signup">Sign Up</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div>
+            <p class="eyebrow">A shelf for serious reading</p>
+            <h1>Islamic, educational, and technical books in one place.</h1>
+            <p>Browse a curated catalog, open a preview, or download a copy. Create an account when you want the shelf to remember you.</p>
+            <div class="hero-actions">
+                <a href="books.html" class="btn btn-signup">Browse the library</a>
+                <a href="about.html" class="btn btn-ghost">How the shelf works</a>
+            </div>
+        </div>
+        <aside class="hero-panel">
+            <strong>Start with a category</strong>
+            <ol>
+                <li>Pick Islamic studies, history, technology, or another shelf.</li>
+                <li>Preview the book or follow the download link.</li>
+                <li>Sign in if you want your name kept on this browser.</li>
+            </ol>
+        </aside>
+    </section>
+
+    <section class="home-section">
+        <div class="section-head">
+            <h2 class="section-title">Shelves</h2>
+            <p>Each card opens the catalog already filtered. The collection is small on purpose, so every title is easy to find.</p>
+        </div>
+        <div class="category-grid">
+            <a class="category-card" href="books.html?cat=islamic">
+                <span>01</span>
+                <h3>Islamic</h3>
+                <p>Quran and major hadith collections.</p>
+            </a>
+            <a class="category-card" href="books.html?cat=tech">
+                <span>02</span>
+                <h3>Technology</h3>
+                <p>Software craft and engineering reading.</p>
+            </a>
+            <a class="category-card" href="books.html?cat=history">
+                <span>03</span>
+                <h3>History</h3>
+                <p>Long views of people and places.</p>
+            </a>
+            <a class="category-card" href="books.html?cat=business">
+                <span>04</span>
+                <h3>Business</h3>
+                <p>Money, companies, and decisions.</p>
+            </a>
+            <a class="category-card" href="books.html?cat=scifi">
+                <span>05</span>
+                <h3>Science fiction</h3>
+                <p>Novels that still get passed around.</p>
+            </a>
+            <a class="category-card" href="books.html?cat=biography">
+                <span>06</span>
+                <h3>Biography</h3>
+                <p>Lives told in the writer’s own frame.</p>
+            </a>
+            <a class="category-card" href="books.html?cat=health">
+                <span>07</span>
+                <h3>Health</h3>
+                <p>Sleep, the body, and daily care.</p>
+            </a>
+            <a class="category-card" href="books.html?cat=law">
+                <span>08</span>
+                <h3>Law and politics</h3>
+                <p>Power, states, and public life.</p>
+            </a>
+        </div>
+    </section>
+
+    <section class="home-section split">
+        <div class="quote">
+            <p>A short shelf is easier to trust. Each title has a cover, a source, and a direct way to preview or download it.</p>
+        </div>
+        <div class="stat-row">
+            <article class="stat">
+                <strong>24 titles</strong>
+                <p class="muted">Currently on the shelves, with room to add more covers.</p>
+            </article>
+            <article class="stat">
+                <strong>Local library</strong>
+                <p class="muted">Runs on XAMPP with Apache, PHP, and MySQL.</p>
+            </article>
+            <article class="stat">
+                <strong>Free to open</strong>
+                <p class="muted">Preview and download links point to the source copies.</p>
+            </article>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <strong>Ebook Shelf</strong>
+                <p>A local reading room for Islamic, educational, and technical books.</p>
+            </div>
+            <div class="footer-links">
+                <a href="books.html">Library</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+        <p class="copy">&copy; 2026 Ebook Shelf. All rights reserved.</p>
+    </footer>
+    <script src="js/site.js"></script>
+</body>
+</html>

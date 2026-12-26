@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Books | Ebook Shelf</title>
+    <link rel="icon" type="image/jpeg" href="images/logoo.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,560;7..72,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img src="images/logoo.jpg" alt="Ebook Shelf logo">
+            <span>Ebook Shelf</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="books.html" class="active">Books</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons" id="auth-buttons">
+            <a href="login.html" class="btn btn-login">Login</a>
+            <a href="signup.html" class="btn btn-signup">Sign Up</a>
+        </div>
+    </header>
+
+
+    <div class="catalog-container">
+        
+        <aside class="sidebar">
+            <h3>Categories</h3>
+            <ul>
+                <li><button type="button" data-cat="all" class="active">All books</button></li>
+                <li><button type="button" data-cat="islamic">Islamic</button></li>
+                <li><button type="button" data-cat="tech">Technology</button></li>
+                <li><button type="button" data-cat="history">History</button></li>
+                <li><button type="button" data-cat="scifi">Science fiction</button></li>
+                <li><button type="button" data-cat="business">Business</button></li>
+                <li><button type="button" data-cat="biography">Biography</button></li>
+                <li><button type="button" data-cat="health">Health</button></li>
+                <li><button type="button" data-cat="law">Law and politics</button></li>
+            </ul>
+        </aside>
+
+
+        <main class="main-content">
+            
+            <div class="catalog-toolbar">
+                <h2 class="section-title" id="page-title">All books</h2>
+                <input type="search" id="book-search" placeholder="Search title or author" aria-label="Search books">
+            </div>
+            
+            <div class="all-books-grid">
+                
+                <div class="book-card islamic">
+                    <img src="images/islamic1.webp" alt="The Noble Quran">
+                    <div class="book-body">
+                        <h4>The Noble Quran</h4>
+                        <p>Kanzul Iman</p>
+                        <div class="card-actions">
+                            <a href="https://www.ahlesunnatpak.com/quran-pak" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/QuranKanzulEman/mode/2up" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card islamic">
+                    <img src="images/islamic2.webp" alt="Sahih Al-Bukhari">
+                    <div class="book-body">
+                        <h4>Sahih Al-Bukhari</h4>
+                        <p>Imam Bukhari (Vol 1)</p>
+                        <div class="card-actions">
+                            <a href="https://www.ahlesunnatpak.com/books/sihah-sitta" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/SahihBukhariJild1_201708/mode/2up" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card islamic">
+                    <img src="images/islamic3.webp" alt="Sahih Muslim">
+                    <div class="book-body">
+                        <h4>Sahih Muslim</h4>
+                        <p>Imam Muslim (Vol 1)</p>
+                        <div class="card-actions">
+                            <a href="https://www.ahlesunnatpak.com/books/sihah-sitta" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/SahihMuslimVol1/mode/2up" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card islamic">
+                    <img src="images/islamic4.webp" alt="Jami' At-Tirmidhi">
+                    <div class="book-body">
+                        <h4>Jami' At-Tirmidhi</h4>
+                        <p>Imam Tirmidhi (Vol 1)</p>
+                        <div class="card-actions">
+                            <a href="https://www.ahlesunnatpak.com/books/sihah-sitta" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/JamiTirmiziJild1/mode/2up" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card islamic">
+                    <img src="images/islamic5.webp" alt="Sunan Ibn Majah">
+                    <div class="book-body">
+                        <h4>Sunan Ibn Majah</h4>
+                        <p>Imam Ibn Majah (Vol 1)</p>
+                        <div class="card-actions">
+                            <a href="https://www.ahlesunnatpak.com/books/sihah-sitta" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/SunanIbnMajahJild1/mode/2up" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card islamic">
+                    <img src="images/islamic6.webp" alt="Sunan An-Nasa'i">
+                    <div class="book-body">
+                        <h4>Sunan An-Nasa'i</h4>
+                        <p>Imam An-Nasa'i (Vol 1)</p>
+                        <div class="card-actions">
+                            <a href="https://www.ahlesunnatpak.com/books/sihah-sitta" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/SunanNasaiJild1/mode/2up" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card islamic">
+                    <img src="images/islamic7.webp" alt="Sunan Abu Dawood">
+                    <div class="book-body">
+                        <h4>Sunan Abu Dawood</h4>
+                        <p>Imam Abu Dawood (Vol 1)</p>
+                        <div class="card-actions">
+                            <a href="https://www.ahlesunnatpak.com/books/sihah-sitta" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/SunanAbuDawoodVol1_201307/mode/2up" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card islamic">
+                    <img src="images/islamic8.webp" alt="Musnad Imam Ahmed">
+                    <div class="book-body">
+                        <h4>Musnad Imam Ahmed</h4>
+                        <p>Imam Ahmed (Vol 1)</p>
+                        <div class="card-actions">
+                            <a href="https://www.ahlesunnatpak.com/books/hadees" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/MusnadImamAhmadBinHanbalUrduVol1/mode/2up" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card islamic">
+                    <img src="images/islamic9.webp" alt="Muwatta Imam Malik">
+                    <div class="book-body">
+                        <h4>Muwatta Imam Malik</h4>
+                        <p>Imam Malik</p>
+                        <div class="card-actions">
+                            <a href="https://www.ahlesunnatpak.com/books/hadees" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/MuwattaImamMalikUrdu/mode/2up" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card islamic">
+                    <img src="images/islamic10.webp" alt="Mishkat al-Masabih">
+                    <div class="book-body">
+                        <h4>Mishkat al-Masabih</h4>
+                        <p>Imam Tabrizi (Vol 1)</p>
+                        <div class="card-actions">
+                            <a href="https://www.ahlesunnatpak.com/books/hadees" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/MishkatAl-masabihUrduVol1/mode/2up" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="book-card tech">
+                    <img src="images/tech1.webp" alt="Clean Code">
+                    <div class="book-body">
+                        <h4>Clean Code</h4>
+                        <p>Robert C. Martin</p>
+                        <div class="card-actions">
+                            <a href="https://archive.org/details/codigo-limpio-robert-cecil-martin" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/codigo-limpio-robert-cecil-martin" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card tech">
+                    <img src="images/tech2.webp" alt="Pragmatic Programmer">
+                    <div class="book-body">
+                        <h4>Pragmatic Programmer</h4>
+                        <p>Andrew Hunt</p>
+                        <div class="card-actions">
+                            <a href="https://cdn.ttgtmedia.com/rms/pdf/pragmatic_programmer_ch4.pdf" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://cdn.ttgtmedia.com/rms/pdf/pragmatic_programmer_ch4.pdf" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="book-card history">
+                    <img src="images/history1.webp" alt="Sapiens">
+                    <div class="book-body">
+                        <h4>Sapiens</h4>
+                        <p>Yuval Noah Harari</p>
+                        <div class="card-actions">
+                            <a href="https://dn790006.ca.archive.org/0/items/spqr-a-history-of-ancient-rome/Sapiens-%20A%20Brief%20History%20of%20Humankind.pdf" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://dn790006.ca.archive.org/0/items/spqr-a-history-of-ancient-rome/Sapiens-%20A%20Brief%20History%20of%20Humankind.pdf" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card history">
+                    <img src="images/history2.webp" alt="Guns Germs and Steel">
+                    <div class="book-body">
+                        <h4>Guns, Germs, & Steel</h4>
+                        <p>Jared Diamond</p>
+                        <div class="card-actions">
+                            <a href="https://archive.org/details/gunsgermssteelfa00diam_0" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/gunsgermssteelfa00diam_0/mode/2up" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="book-card scifi">
+                    <img src="images/scifi1.webp" alt="Dune">
+                    <div class="book-body">
+                        <h4>Dune</h4>
+                        <p>Frank Herbert</p>
+                        <div class="card-actions">
+                            <a href="https://archive.org/details/Dune" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/Dune" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card scifi">
+                    <img src="images/scifi2.webp" alt="1984">
+                    <div class="book-body">
+                        <h4>1984</h4>
+                        <p>George Orwell</p>
+                        <div class="card-actions">
+                            <a href="https://archive.org/details/1984-george-orwell_20220718" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/1984-george-orwell_20220718/mode/2up" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="book-card business">
+                    <img src="images/business1.webp" alt="Zero to One">
+                    <div class="book-body">
+                        <h4>Zero to One</h4>
+                        <p>Peter Thiel</p>
+                        <div class="card-actions">
+                            <a href="https://archive.org/details/ZeroToOneByPeterThiel" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/ZeroToOneByPeterThiel" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card business">
+                    <img src="images/business2.webp" alt="Rich Dad Poor Dad">
+                    <div class="book-body">
+                        <h4>Rich Dad Poor Dad</h4>
+                        <p>Robert Kiyosaki</p>
+                        <div class="card-actions">
+                            <a href="https://archive.org/details/rich-dad-poor-dad-urdu_202501" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/rich-dad-poor-dad-urdu_202501" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="book-card biography">
+                    <img src="images/bio1.webp" alt="Wings of Fire">
+                    <div class="book-body">
+                        <h4>Wings of Fire</h4>
+                        <p>Dr. APJ Abdul Kalam</p>
+                        <div class="card-actions">
+                            <a href="https://www.scribd.com/document/825438153/Wings-of-Fire" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://www.scribd.com/document/825438153/Wings-of-Fire" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card biography">
+                    <img src="images/bio2.webp" alt="Zinda Rood">
+                    <div class="book-body">
+                        <h4>Zinda Rood</h4>
+                        <p>Dr. Javid Iqbal (Allama Iqbal)</p>
+                        <div class="card-actions">
+                            <a href="https://archive.org/details/zinda-rood" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/zinda-rood/mode/2up" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="book-card health">
+                    <img src="images/health1.webp" alt="Why We Sleep">
+                    <div class="book-body">
+                        <h4>Why We Sleep</h4>
+                        <p>Matthew Walker</p>
+                        <div class="card-actions">
+                            <a href="https://archive.org/details/whywesleepunlock0000walk" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/whywesleepunlock0000walk" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card health">
+                    <img src="images/health2.webp" alt="The Body">
+                    <div class="book-body">
+                        <h4>The Body</h4>
+                        <p>Bill Bryson</p>
+                        <div class="card-actions">
+                            <a href="https://lifefeeling.in/pdf-the-body-by-bill-bryson-pdf-download-read-2/" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://lifefeeling.in/pdf-the-body-by-bill-bryson-pdf-download-read-2/" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                
+                <div class="book-card law">
+                    <img src="images/law1.webp" alt="The Prince">
+                    <div class="book-body">
+                        <h4>The Prince</h4>
+                        <p>Niccolo Machiavelli</p>
+                        <div class="card-actions">
+                            <a href="https://archive.org/details/princeclassics00nicc" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/princeclassics00nicc" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card law">
+                    <img src="images/law2.webp" alt="Jinnah of Pakistan">
+                    <div class="book-body">
+                        <h4>Jinnah: Creator of Pakistan</h4>
+                        <p>Hector Bolitho</p>
+                        <div class="card-actions">
+                            <a href="https://archive.org/details/JinnahCreatorOfPakistanByHectorBolitho" target="_blank" class="btn-dl">Download</a>
+                            <a href="https://archive.org/details/JinnahCreatorOfPakistanByHectorBolitho/mode/2up" target="_blank" class="btn-prev">Preview</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <p id="empty-note" class="empty-note" hidden>No books match that shelf or search.</p>
+            <div class="library-note">
+                <h3>The shelf is still growing</h3>
+                <p>Arabic, English, and Urdu titles can be added beside the ones already here.</p>
+            </div>
+
+        </main>
+    </div>
+
+
+    <footer class="site-footer">
+        <p class="copy">&copy; 2026 Ebook Shelf. All rights reserved.</p>
+    </footer>
+
+    <script src="js/site.js"></script>
+    <script>
+        var currentCategory = "all";
+        var titles = {
+            all: "All books",
+            islamic: "Islamic books",
+            tech: "Technology",
+            history: "History",
+            scifi: "Science fiction",
+            business: "Business",
+            biography: "Biography",
+            health: "Health",
+            law: "Law and politics"
+        };
+
+        function filterBooks(category) {
+            currentCategory = titles[category] ? category : "all";
+            document.querySelectorAll(".sidebar button").forEach(function (button) {
+                button.classList.toggle("active", button.getAttribute("data-cat") === currentCategory);
+            });
+            applyFilters();
+        }
+
+        function applyFilters() {
+            var query = document.getElementById("book-search").value.trim().toLowerCase();
+            var visible = 0;
+            document.getElementById("page-title").textContent = titles[currentCategory];
+
+            document.querySelectorAll(".book-card").forEach(function (book) {
+                var matchesCategory = currentCategory === "all" || book.classList.contains(currentCategory);
+                var text = book.textContent.toLowerCase();
+                var matchesQuery = query === "" || text.indexOf(query) !== -1;
+                var show = matchesCategory && matchesQuery;
+                book.style.display = show ? "flex" : "none";
+                if (show) {
+                    visible += 1;
+                }
+            });
+
+            document.getElementById("empty-note").hidden = visible !== 0;
+        }
+
+        document.querySelectorAll(".sidebar button").forEach(function (button) {
+            button.addEventListener("click", function () {
+                filterBooks(button.getAttribute("data-cat"));
+            });
+        });
+
+        document.getElementById("book-search").addEventListener("input", applyFilters);
+
+        var requested = new URLSearchParams(window.location.search).get("cat");
+        if (requested && titles[requested]) {
+            filterBooks(requested);
+        }
+    </script>
+
+</body>
+</html>

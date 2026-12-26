@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Ebook Shelf</title>
+    <link rel="icon" type="image/jpeg" href="images/logoo.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,560;7..72,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img src="images/logoo.jpg" alt="Ebook Shelf logo">
+            <span>Ebook Shelf</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons" id="auth-buttons">
+            <a href="login.html" class="btn btn-login">Login</a>
+            <a href="signup.html" class="btn btn-signup">Sign Up</a>
+        </div>
+    </header>
+
+    <main class="form-card">
+        <h2>Welcome back</h2>
+        <p class="muted">Use the email and password from your Ebook Shelf account.</p>
+        <div id="notice" class="notice" hidden></div>
+        <form action="php/auth_login.php" method="POST">
+            <input type="email" name="email" placeholder="Email address" maxlength="100" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+        <p class="switch">Need an account? <a href="signup.html">Sign up</a></p>
+    </main>
+
+    <footer class="site-footer">
+        <p class="copy">&copy; 2026 Ebook Shelf. All rights reserved.</p>
+    </footer>
+    <script src="js/site.js"></script>
+</body>
+</html>
